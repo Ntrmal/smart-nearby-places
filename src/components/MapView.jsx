@@ -16,7 +16,8 @@ function MapView({ location, places = [], onMapLoad }) {
     return (
     
     <LoadScript
-      googleMapsApiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
+      googleMapsApiKey="AIzaSyDshlE6_foEqy71fQWx2IHa1O0jBZkBzE4"
+
       libraries={libraries}
     >
       <div className="map-wrapper">
