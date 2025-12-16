@@ -1,0 +1,43 @@
+.mood-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* Base pill */
+.mood-btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.mood-btn:hover {
+  background-color: #f3f4f6;
+  border-color: #c7d2fe;
+}
+
+/* Active (selected) */
+.mood-btn.active {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+  .mood-btn {
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+}

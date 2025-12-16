@@ -1,0 +1,29 @@
+.map-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Map surface */
+.map-card {
+  width: 100%;
+  max-width: 1000px;
+  height: 420px;
+
+  border-radius: 16px;
+  overflow: hidden;
+
+  background: white;
+  border: 1px solid #e5e7eb;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .map-card {
+    height: 280px;
+  }
+}

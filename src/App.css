@@ -1,0 +1,341 @@
+/* RESET */
+html,
+body 
+#root{
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+ background-color: #eef2f7; /* 👈 SOLID PROFESSIONAL COLOR */
+  /* OR use gradient (optional) */
+  /* background: linear-gradient(180deg, #f8fafc, #eef2f7, #e5eaf1); */
+
+  color: #1f2937;
+}
+
+
+/* PAGE WRAPPER */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 28px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+
+/* HEADER */
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.app-header p {
+  color: #6b7280;
+  font-size: 15px;
+}
+.app-container {
+  min-height: 100vh;   
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+
+/* CARD BASE */
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+.action-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center; /* 👈 THIS FIXES IT */
+}
+
+
+.location-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+  transition: all 0.25s ease;
+}
+
+.location-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.45);
+}
+
+.location-btn:active {
+  transform: translateY(0);
+}
+/* GRID */
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 28px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.06),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.place-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* NEAREST */
+.places-section {
+  margin-top: 40px;
+}
+
+.places-section h2 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.place-nearest {
+  border: 2px solid #2563eb;
+  background-color: #eff6ff;
+}
+
+.place-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.place-meta {
+  font-size: 14px;
+  color: #6b7280;
+}
+.carousel-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Horizontal carousel */
+.carousel {
+  display: flex;
+  gap: 20px;
+
+  max-width: 1000px;     /* 👈 SAME IDEA AS MAP */
+  width: 100%;
+
+  overflow-x: auto;
+  padding: 20px 10px 30px;
+
+  scroll-behavior: smooth;
+}
+
+/* Hide ugly scrollbar (still scrollable) */
+.carousel::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background-color: #c7d2fe;
+  border-radius: 999px;
+}
+
+/* CARD BASE */
+.carousel-card {
+  min-width: 260px;
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    opacity 0.35s ease;
+
+  transform-origin: center center;
+}
+
+/* DEFAULT RECOMMENDED (subtle emphasis) */
+.carousel-recommended {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+
+/* MAGNIFY ON HOVER */
+.carousel-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  z-index: 5;
+}
+
+/* DIM NON-HOVERED CARDS */
+.carousel:hover .carousel-card {
+  opacity: 0.6;
+}
+
+.carousel:hover .carousel-card:hover {
+  opacity: 1;
+}
+/* SELECTED CARD (STRONG FOCUS) */
+.carousel-selected {
+  transform: scale(1.14);
+  z-index: 10;
+
+  border: 2px solid #2563eb;
+  background: linear-gradient(180deg, #eff6ff, #ffffff);
+
+  box-shadow: 0 25px 55px rgba(37, 99, 235, 0.35);
+}
+
+/* When one card is selected, dim others */
+.carousel:has(.carousel-selected) .carousel-card {
+  opacity: 0.5;
+  transform: scale(0.96);
+}
+
+/* Keep selected card fully visible */
+.carousel:has(.carousel-selected) .carousel-selected {
+  opacity: 1;
+  transform: scale(1.14);
+}
+
+
+/* MOBILE: reduce zoom (important) */
+@media (max-width: 768px) {
+  .carousel {
+    padding: 14px 6px 24px;
+  }
+
+  .carousel-selected {
+    transform: scale(1.06);
+  }
+}
+/* CENTERED SLIDING CAROUSEL */
+.carousel-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.carousel {
+  display: flex;
+  gap: 20px;
+
+  max-width: 1000px;
+  width: 100%;
+
+  overflow-x: auto;
+  padding: 20px 10px 30px;
+
+  scroll-behavior: smooth;
+}
+
+/* CARD */
+.carousel-card {
+  min-width: 260px;
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    opacity 0.35s ease;
+
+  transform-origin: center center;
+}
+
+/* RECOMMENDED */
+.carousel-recommended {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+
+/* HOVER MAGNIFY */
+.carousel-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+  z-index: 5;
+}
+
+/* SELECTED MAGNIFY */
+.carousel-selected {
+  transform: scale(1.14);
+  z-index: 10;
+
+  border: 2px solid #2563eb;
+  background: linear-gradient(180deg, #eff6ff, #ffffff);
+  box-shadow: 0 25px 55px rgba(37, 99, 235, 0.35);
+}
+
+/* DIM OTHERS */
+.carousel:has(.carousel-selected) .carousel-card {
+  opacity: 0.5;
+  transform: scale(0.96);
+}
+
+.carousel:has(.carousel-selected) .carousel-selected {
+  opacity: 1;
+  transform: scale(1.14);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .carousel-selected {
+    transform: scale(1.06);
+  }
+}
