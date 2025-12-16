@@ -9,7 +9,12 @@ const containerStyle = {
 const libraries = ["places"];
 
 function MapView({ location, places = [], onMapLoad }) {
-  return (
+  console.log(
+  "Google Maps API key:",
+  import.meta.env.VITE_GOOGLE_MAPS_API_KEY
+);
+    return (
+    
     <LoadScript
       googleMapsApiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}
       libraries={libraries}
